@@ -44,20 +44,20 @@ hooks:
     errorHandling: warn
 market:
   slug: node-ts-cli
-  name: Node.js TypeScript CLI 模板
-  summary: 默认使用 Node.js 24 LTS 与 TypeScript 的命令行工具脚手架，内置 Commander、Vitest 与 ESLint，可选择 Node.js 22。
+  name: Node.js TypeScript CLI
+  summary: TypeScript command-line starter with Commander, Vitest and ESLint.
   description: |
-    ## Node.js TypeScript CLI 模板
+    ## Node.js TypeScript CLI template
 
-    用于快速创建可发布到 npm 的命令行工具项目：
+    For quickly scaffolding a CLI tool publishable to npm:
 
-    - **Commander** 组织子命令、选项与帮助输出
-    - **TypeScript + tsc** 编译到 `dist/`，`bin` 入口带 shebang
-    - **Vitest** 单元测试，示例覆盖工具函数
-    - **ESLint**（flat config）保证代码风格一致
+    - **Commander** organizes subcommands, options and help output
+    - **TypeScript + tsc** compiles to `dist/`; the `bin` entry carries a shebang
+    - **Vitest** unit tests covering the utility functions
+    - **ESLint** (flat config) for consistent code style
 
-    生成后即可 `npm run build`、`npm test`，并通过 `node dist/cli.js --help` 验证。
-  category: CLI 工具
+    After generation, run `npm run build`, `npm test` and verify with `node dist/cli.js --help`.
+  category: CLI tools
   tags:
     - Node.js
     - TypeScript
@@ -66,13 +66,21 @@ market:
   version: 1.0.0
   gitUrl: https://github.com/agilebuilder/template-node-typescript-cli.git
   defaultBranch: main
-  englishMetadata:
-    name: Node.js TypeScript CLI
-    summary: TypeScript command-line starter with Commander, Vitest and ESLint.
-    description: Build an npm-distributed CLI with Commander commands, TypeScript
-      compilation, a shebang entry point, Vitest examples and ESLint flat
-      configuration. Generated projects support build, test and type checking.
-    category: CLI tools
+  metadata-zh:
+    name: Node.js TypeScript CLI 模板
+    summary: 默认使用 Node.js 24 LTS 与 TypeScript 的命令行工具脚手架，内置 Commander、Vitest 与 ESLint，可选择 Node.js 22。
+    description: |
+      ## Node.js TypeScript CLI 模板
+
+      用于快速创建可发布到 npm 的命令行工具项目：
+
+      - **Commander** 组织子命令、选项与帮助输出
+      - **TypeScript + tsc** 编译到 `dist/`，`bin` 入口带 shebang
+      - **Vitest** 单元测试，示例覆盖工具函数
+      - **ESLint**（flat config）保证代码风格一致
+
+      生成后即可 `npm run build`、`npm test`，并通过 `node dist/cli.js --help` 验证。
+    category: CLI 工具
     tags:
       - Node.js
       - TypeScript
