@@ -5,6 +5,7 @@
 ## 技术栈
 
 - Node.js <%= nodeVersion %>+ / TypeScript
+- 本地开发工具请使用 Node.js 22.13+（22 系列）或 24 系列，并满足上方目标版本。
 - [Commander](https://github.com/tj/commander.js)：命令行参数与子命令组织
 - [Vitest](https://vitest.dev/)：单元测试
 - [ESLint](https://eslint.org/)（flat config）：代码检查
@@ -24,7 +25,7 @@
 │   └── greet.test.ts     # Vitest 示例测试
 ├── eslint.config.mjs     # ESLint flat config
 ├── tsconfig.json         # tsc 构建配置
-└── vitest.config.ts      # Vitest 配置
+└── vitest.config.mts      # Vitest 配置
 ```
 
 ## 快速开始

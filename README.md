@@ -5,6 +5,7 @@
 ## Tech Stack
 
 - Node.js <%= nodeVersion %>+ / TypeScript
+- For development tools, use Node.js 22.13+ in the 22.x line or Node 24.x and satisfy the target version above.
 - [Commander](https://github.com/tj/commander.js): CLI arguments and subcommand organization
 - [Vitest](https://vitest.dev/): unit testing
 - [ESLint](https://eslint.org/) (flat config): linting
@@ -24,7 +25,7 @@
 │   └── greet.test.ts     # Vitest example tests
 ├── eslint.config.mjs     # ESLint flat config
 ├── tsconfig.json         # tsc build config
-└── vitest.config.ts      # Vitest config
+└── vitest.config.mts      # Vitest config
 ```
 
 ## Quick Start
